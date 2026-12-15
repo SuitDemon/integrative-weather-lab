@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather Dashboard</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        font-family: "Segoe UI", system-ui, sans-serif;
+        max-width: 26rem;
+        margin: 3rem auto;
+        padding: 0 1rem;
+      }
+      select,
+      button {
+        font: inherit;
+        padding: 0.5rem 0.75rem;
+      }
+      #output {
+        margin-top: 1.5rem;
+        padding: 1rem;
+        border-left: 4px solid #1d75bd;
+        white-space: pre-line;
+        font-size: 1.25rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Weather Dashboard</h1>
+
+    <label for="city">City</label>
+    <select id="city">
+      <option value="14.5995,120.9842">Manila</option>
+      <option value="51.5072,-0.1276">London</option>
+      <option value="35.6762,139.6503">Tokyo</option>
+    </select>
+    <button type="button" id="fetch-btn">Fetch Weather</button>
+
+    <div id="output" aria-live="polite">Choose a city, then fetch.</div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
